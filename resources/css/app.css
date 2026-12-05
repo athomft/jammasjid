@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../resources/views/**/*.blade.php';
+@source '../../app/Livewire/**/*.php';
+@source '../../app/Http/Controllers/FrontApiController.php';
+
+@theme {
+    --font-sans: 'ABeeZee', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-arabic: 'Amiri', serif;
+
+    --breakpoint-sm: 980px;
+    --breakpoint-md: 1280px;
+    --breakpoint-lg: 1366px;
+    --breakpoint-xl: 1920px;
+
+    --color-masjid: #60a5fa;
+    --color-green1: #fbbf24;
+    --color-yellow1: #fbbf24;
+    --color-cream: #fafaf9;
+    --color-terbit: #047857;
+    --color-subuh: #3b82f6;
+    --color-dzuhur: #fbbf24;
+    --color-ashar: #60a5fa;
+    --color-maghrib: #d97706;
+    --color-isya: #3b82f6;
+
+    --animate-blink: blink 2s linear infinite;
+
+    @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+    }
+}
+
+@font-face {
+    font-family: "Amiri";
+    src: url("https://fonts.gstatic.com/s/amiri/v27/J7aRnpd8CGxBHpUrtLMA7w.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+.glass {
+    background: rgba(0, 0, 0, 0.80);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.prayer-card {
+    background: rgba(12, 10, 9, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 3px solid var(--accent);
+}
+
+.text-glow {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.divider-glow {
+    background: linear-gradient(90deg, transparent, rgba(96, 165, 250, 0.35), transparent);
+    height: 1px;
+}
+
+.font-arabic {
+    font-family: 'Amiri', 'Traditional Arabic', 'Scheherazade New', serif !important;
+}
+
+.text-arabic-xl {
+    font-size: 80px !important;
+    line-height: 1.35 !important;
+}
+
+.text-terjemahan-xl {
+    font-size: 52px !important;
+    line-height: 1.4 !important;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+}
+
+.dark button:focus-visible,
+.dark a:focus-visible,
+.dark input:focus-visible,
+.dark select:focus-visible,
+.dark textarea:focus-visible {
+    outline-color: #60a5fa;
+}
+
