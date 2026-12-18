@@ -9,13 +9,6 @@ use Illuminate\View\View;
 
 class KontenController extends Controller
 {
-    public function index(): View
-    {
-        $data = Konten::get();
-
-        return view('admin.konten.index', compact('data'));
-    }
-
     public function indexTengah(): View
     {
         return view('admin.konten-tengah.index');

@@ -35,6 +35,8 @@
 /bootstrap/cache/*.php
 !/bootstrap/cache/.gitignore
 /storage/*.key
+/storage/framework/views/*.php
+!/storage/framework/views/.gitignore
 /storage/logs/*.log
 /storage/pail
 /vendor
